@@ -1,0 +1,23 @@
+apply plugin: 'com.android.application'
+
+android {
+    namespace 'com.farvex.tv'
+    compileSdk 34
+
+    defaultConfig {
+        applicationId "com.farvex.tv"
+        minSdk 21
+        targetSdk 34
+        versionCode 1
+        versionName "1.0-lite"
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+        }
+    }
+}
+
+dependencies {
+}
